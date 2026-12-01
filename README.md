@@ -1,4 +1,4 @@
-# Portal Pembayaran Sekolah (Flutter + Supabase)
+# Portal Pembayaran Sekolah
 
 Aplikasi pembayaran sekolah berbasis **Flutter** dan **Supabase** (PostgreSQL, Auth, RLS, RPC, dan Edge Functions) untuk pengelolaan tagihan bulanan (SPP), tagihan bebas/cicilan, jurnal kas, laporan keuangan, serta portal siswa dan cek tagihan publik.
 
