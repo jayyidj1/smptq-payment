@@ -1,0 +1,7 @@
+project_id = "smptq_payment"
+
+[functions.admin-student]
+verify_jwt = false
+
+[functions.admin-operations]
+verify_jwt = false

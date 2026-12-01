@@ -1,0 +1,6 @@
+{
+  "SUPABASE_URL": "https://YOUR_PROJECT_REF.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_YOUR_KEY_HERE",
+  "SUPABASE_STUDENT_EMAIL_DOMAIN": "student.yps-miftahul-falah-diski.id",
+  "SUPABASE_LEGACY_STUDENT_EMAIL_DOMAIN": "student.smp-tq-al-ikhlas.id"
+}
